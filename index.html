@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>فهرس قناة البحث العلمي</title>
-<meta name="description" content="فهرس موضوعي لقناة «البحث العلمي»: مهارات كتابة البحث، المخطوطات والتحقيق، الكشافات والقرارات، المكتبات والمحركات، والأدوات التقنية للباحث.">
+<meta name="description" content="فهرس مصنّف لقناة «البحث العلمي»: أقسام كبيرة، تحتها أنواع، تحتها المنشورات.">
 <meta name="theme-color" content="#1d2a44">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-512.png">
@@ -18,191 +18,164 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Amiri",serif;font-size:18px;line-height:1.65}
 a{color:inherit;text-decoration:none}
-header{background:var(--navy);color:#fff;padding:26px 16px 22px}
-.in{max-width:760px;margin:0 auto}
-header h1{margin:0;font-size:27px;cursor:pointer}
+header{background:var(--navy);color:#fff;padding:24px 16px 20px}
+.in{max-width:720px;margin:0 auto}
+header h1{margin:0;font-size:26px}
+header h1 a{color:#fff}
 header p{margin:2px 0 14px;color:#cbbf9f;font-size:15px}
-#q{width:100%;padding:12px 16px;font:inherit;font-size:18px;border:none;border-radius:14px;background:#fff;color:var(--ink)}
+#q{width:100%;padding:11px 16px;font:inherit;font-size:18px;border:none;border-radius:14px;background:#fff;color:var(--ink)}
 #q:focus{outline:3px solid var(--gold)}
-main{max-width:760px;margin:0 auto;padding:18px 14px 50px}
-h2.sec{font-size:19px;margin:26px 0 10px;color:var(--navy)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;gap:4px;min-height:132px;transition:.15s}
-.card:active{transform:scale(.98)}
-.card .ic{font-size:28px;line-height:1}
-.card b{font-size:18.5px;line-height:1.45}
-.card small{color:var(--muted);font-size:14px;margin-top:auto}
+main{max-width:720px;margin:0 auto;padding:16px 14px 50px}
+.crumbs{font-size:15px;color:var(--muted);margin:2px 0 12px;line-height:1.9}
+.crumbs a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+.crumbs .sep{margin:0 6px;color:var(--gold)}
+.lvl{font-size:14px;color:var(--gold);font-weight:700}
+h2.ttl{font-size:22px;line-height:1.5;margin:0 0 4px;color:var(--navy)}
+.sub{color:var(--muted);font-size:15px;margin:0 0 14px}
 .list{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.row{display:flex;align-items:center;gap:10px;padding:11px 14px;border-top:1px solid var(--line);cursor:pointer}
-.list>:first-child .row,.list>.row:first-child{border-top:none}
-.list>details:first-child>summary.row{border-top:none}
-.row:active{background:var(--soft)}
-.tt{flex:1;min-width:0}
-.crumb{display:block;color:var(--muted);font-size:13.5px;line-height:1.4}
+.node{display:flex;align-items:center;gap:12px;padding:13px 14px;border-top:1px solid var(--line)}
+.list>:first-child,.list>:first-child>summary{border-top:none}
+.node:active{background:var(--soft)}
+.num{flex:none;min-width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.big .num{min-width:38px;height:38px;font-size:17px;background:var(--gold)}
+.nt{flex:1;min-width:0;font-size:18px;line-height:1.5}
+.big .nt{font-weight:700}
+.nt small{display:block;color:var(--muted);font-size:14px;font-weight:400}
+.chev{flex:none;color:var(--gold);font-size:20px}
+.post{display:flex;align-items:center;gap:10px;padding:11px 14px;border-top:1px solid var(--line)}
+.post:active{background:var(--soft)}
+.post .pt{flex:1;min-width:0}
+.post .pt small{display:block;color:var(--muted);font-size:13.5px;line-height:1.4}
 .k{flex:none;font-size:12.5px;color:var(--gold);border:1px solid var(--soft);background:#fbf6ea;border-radius:8px;padding:0 7px;white-space:nowrap}
-details.ser>summary{list-style:none}
+details.ser>summary{list-style:none;cursor:pointer}
 details.ser>summary::-webkit-details-marker{display:none}
-details.ser .parts{padding:0 14px 8px;background:#fcf9f2}
-details.ser .parts a{display:block;padding:5px 12px;border-inline-start:2px solid var(--soft);font-size:16.5px}
-.back{display:inline-block;color:var(--navy);font-size:16px;margin-bottom:6px}
-.chead{display:flex;gap:10px;align-items:flex-start;margin-bottom:6px}
-.chead .ic{font-size:30px;line-height:1.2}
-.chead h1{font-size:23px;margin:0;line-height:1.45}
-.chips{position:sticky;top:0;z-index:4;background:var(--bg);display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 -14px;padding:10px 14px}
-.chips::-webkit-scrollbar{display:none}
-.chips a{flex:none;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 13px;font-size:15px;white-space:nowrap}
-.chips a.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-.grp{font-size:15px;color:var(--gold);margin:24px 2px -4px;font-weight:700}
-h3.st{font-size:18px;margin:20px 2px 8px;color:var(--navy);scroll-margin-top:60px}
+details.ser .parts{background:#fcf9f2;padding:2px 14px 8px}
+details.ser .parts a{display:block;padding:6px 12px;border-inline-start:2px solid var(--soft);font-size:16.5px}
 .empty{text-align:center;color:var(--muted);padding:30px 0}
-footer{text-align:center;color:var(--muted);font-size:13.5px;padding:24px 0 0}
+footer{text-align:center;color:var(--muted);font-size:13.5px;padding:22px 0 0}
 footer a{text-decoration:underline}
 mark{background:#f5dd9e;color:inherit;border-radius:3px}
-.homebtn{display:none;color:var(--soft);font-size:15px;border:1px solid rgba(241,230,204,.4);border-radius:999px;padding:2px 12px;margin-bottom:10px}
-body.inner .homebtn{display:inline-block}
-.chips a.hm{background:var(--gold);color:#fff;border-color:var(--gold)}
-.post{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 16px}
-.post .crumb{font-size:14px}
-.post h1{font-size:23px;line-height:1.5;margin:6px 0 4px}
-.meta{color:var(--muted);font-size:14px;display:flex;gap:10px;flex-wrap:wrap}
-.txt{font-size:19px;margin-top:14px;overflow-wrap:anywhere}
-.txt a{color:#2c4a8a;text-decoration:underline}
-.txt blockquote{margin:8px 0;padding:4px 12px;border-inline-start:3px solid var(--gold);background:#faf5e8}
-.post img{width:100%;border-radius:12px;margin-top:12px;display:block}
-.box{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border-radius:14px;background:#fbf6ea;border:1px solid var(--soft)}
-.box .bi{font-size:26px}
-.box .bt{flex:1;min-width:0;overflow-wrap:anywhere;font-size:16.5px;line-height:1.5}
-.box .bt small{display:block;color:var(--muted);font-size:14px}
-.btn{flex:none;background:var(--navy);color:#fff;border-radius:10px;padding:7px 14px;font-size:15px}
-a.prev{display:block;margin-top:14px;border:1px solid var(--line);border-radius:14px;padding:10px 14px;background:#fff}
-a.prev b{display:block}
-a.prev small{color:var(--muted);display:block;font-size:14px}
-.pager{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
-.pager a{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:6px 14px;font-size:15px}
-.tglink{display:block;text-align:center;color:var(--muted);font-size:14px;margin-top:16px;text-decoration:underline}
 </style>
 </head>
 <body>
 <header><div class="in">
-  <a id="homeBtn" class="homebtn" href="#">⌂ القائمة الرئيسية</a>
-  <h1 id="home">فهرس قناة «البحث العلمي»</h1>
-  <p>دليل الباحث إلى كل ما نُشر في القناة</p>
-  <input id="q" type="search" placeholder="ابحث في الفهرس…" autocomplete="off">
+  <h1><a href="#">فهرس قناة «البحث العلمي»</a></h1>
+  <p>اختر القسم، ثم النوع، ثم المنشور</p>
+  <input id="q" type="search" placeholder="أو ابحث في كل المنشورات…" autocomplete="off">
 </div></header>
 <main id="app"></main>
 <script>
-const ICONS=["✍️","📜","📚","🔎","💻","🧩"];
-const SHORT=["كتابة البحث العلمي","المخطوطات والتحقيق","الموسوعات والكشافات والقرارات","المكتبات والمجلات والمحركات","أدوات تقنية للباحث","منوّع"];
+const ORD=["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن"];
+const AR=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const LET=["أ","ب","ج","د","هـ","و","ز","ح","ط","ي"];
 const KIND={P:"PDF",F:"ملف",L:"موقع",V:"مقطع",T:"فائدة",A:"تطبيق"};
-const S={d:null,q:"",chs:[],loc:{}};
+const TITLES=["فوائد ونصائح متعلقة بجميع مراحل كتابة البحث العلمي وقنوات لخدمة الباحثين",
+ "مهارات وطرق التحقيق ومصادر إيجاد المخطوطات ومهارات البحث فيها",
+ "الموسوعات والكشافات وقرارات المجامع والهيئات والفتاوى",
+ "المكتبات والمجلات والمحركات البحثية وشروحاتها ومهارات التعامل معها",
+ "أدوات مساعدة للتعامل مع ملفات PDF والوورد وأمور تقنية مساعدة للباحث",
+ "منوّع"];
 const norm=s=>s.replace(/[ً-ْٰـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").toLowerCase();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const strip=t=>t.replace(/^[أ-ي]-\s*/,"");
-let byId={};const tg=id=>"https://t.me/"+S.d.channel+"/"+id;
+const strip=t=>t.replace(/^[أ-ي]{1,2}-\s*/,"");
+let D,byId={},ROOT,Q="";
+const tg=id=>"https://t.me/"+D.channel+"/"+id;
 
+/* ——— بناء الشجرة: قسم ← نوع ← (نوع فرعي) ← منشورات ——— */
 function build(){
-  const d=S.d,used=new Set(),mark=p=>{used.add(p.id);if(p.s&&d.series[p.s])d.series[p.s].parts.forEach(i=>used.add(i))};
-  d.chapters.forEach(c=>c.sections.forEach(s=>(s.items||[]).forEach(([id])=>{const p=id!=null&&byId[id];if(p)mark(p)})));
-  const item=(p,label)=>{const ser=p.s&&d.series[p.s];return{p:ser?byId[ser.parts[0]]||p:p,label:ser&&!label?ser.title:(label||p.title),ser}};
-  let chs=d.chapters.map(c=>({title:c.title,auto:c.auto,sections:c.sections.map(s=>{
-    let items=[];
-    if(s.items)s.items.forEach(([id,label])=>{const p=id!=null&&byId[id];if(p)items.push(item(p,label))});
-    else{const src=s.cat==="*"?[...d.posts].sort((a,b)=>b.id-a.id):d.posts;
-      src.forEach(p=>{if(used.has(p.id)||(s.cat!=="*"&&p.cat!==s.cat)||(s.new&&!p.auto))return;mark(p);items.push(item(p))})}
-    return{t:strip(s.t),group:(s.group||[]).map(strip),items};
-  }).filter(s=>s.items.length)})).filter(c=>c.sections.length);
-  const extra=chs.filter(c=>c.auto),real=chs.filter(c=>!c.auto);
-  extra.forEach(c=>c.sections.forEach(s=>{if(s.t==="مواد أخرى")s.t="منشورات أخرى";real[real.length-1].sections.push(s)}));
-  S.chs=real;
-  real.forEach((c,ci)=>c.sections.forEach(s=>s.items.forEach(it=>{if(!S.loc[it.p.id])S.loc[it.p.id]={ci,st:s.t}})));
+  const used=new Set(),mark=p=>{used.add(p.id);if(p.s&&D.series[p.s])D.series[p.s].parts.forEach(i=>used.add(i))};
+  D.chapters.forEach(c=>c.sections.forEach(s=>(s.items||[]).forEach(([id])=>{const p=id!=null&&byId[id];if(p)mark(p)})));
+  const item=(p,label)=>{const ser=p.s&&D.series[p.s];
+    return{p:ser?byId[ser.parts[0]]||p:p,label:label||(ser?ser.title:p.title),ser:ser&&ser.parts.length>1?ser:null}};
+  const real=D.chapters.filter(c=>!c.auto),extra=D.chapters.filter(c=>c.auto);
+  ROOT={title:"الأقسام",items:[],kids:real.map((c,i)=>({title:TITLES[i]||c.title,kids:[],items:[]}))};
+  real.forEach((c,ci)=>{
+    const sec=ROOT.kids[ci];
+    c.sections.forEach(s=>{
+      let node=sec;
+      [...(s.group||[]),s.t].map(strip).forEach(name=>{
+        let k=node.kids.find(x=>x.title===name);
+        if(!k){k={title:name,kids:[],items:[]};node.kids.push(k)}node=k});
+      const seen=new Set(node.items.map(x=>x.p.id));
+      (s.items||[]).forEach(([id,label])=>{const p=id!=null&&byId[id];if(p&&!seen.has(p.id)){seen.add(p.id);node.items.push(item(p,label))}});
+    });
+  });
+  // كل ما لم يُصنَّف (ومنه الجديد) يدخل في «منوّع»
+  const misc=ROOT.kids[ROOT.kids.length-1];
+  const target=misc.kids.length===1?misc.kids[0]:misc;
+  const rest=[...D.posts].sort((a,b)=>b.id-a.id).filter(p=>!used.has(p.id));
+  const fresh=rest.filter(p=>p.auto),old=rest.filter(p=>!p.auto);
+  const add=p=>{if(used.has(p.id))return;mark(p);target.items.push(item(p))};
+  fresh.forEach(add);old.forEach(add);
+  // إن كان للقسم نوع واحد بالاسم نفسه فاعرض منشوراته مباشرة
+  ROOT.kids.forEach(s=>{if(s.kids.length===1&&!s.kids[0].kids.length&&!s.items.length){s.items=s.kids[0].items;s.kids=[]}});
+  const count=n=>n.items.length+n.kids.reduce((a,k)=>a+count(k),0);
+  const walk=(n,path)=>{n.count=count(n);n.path=path;n.kids.forEach((k,i)=>walk(k,[...path,i]))};walk(ROOT,[]);
 }
-function hl(t){let o=esc(t);if(!S.q)return o;S.q.split(/\s+/).filter(w=>w.length>1).forEach(w=>{o=o.split(esc(w)).join("<mark>"+esc(w)+"</mark>")});return o}
-function rowHtml(it,crumb){
-  const {p,label,ser}=it;
-  const tt=`<span class="tt">${hl(label)}${crumb?`<span class="crumb">${esc(crumb)}</span>`:""}</span>`;
-  if(ser&&ser.parts.length>1){
-    return `<details class="ser"><summary class="row">${tt}<span class="k">${ser.parts.length} أجزاء ▾</span></summary><div class="parts">`+
-      ser.parts.map(i=>byId[i]).filter(Boolean).map(x=>`<a href="#p=${x.id}">${esc(x.title)}</a>`).join("")+`</div></details>`;
-  }
-  return `<a class="row" href="#p=${p.id}">${tt}<span class="k">${KIND[p.kind]||""}</span></a>`;
+const nodeAt=path=>path.reduce((n,i)=>n&&n.kids[i],ROOT);
+const href=path=>"#/"+path.join("/");
+
+/* ——— العرض ——— */
+function label(depth,i){return depth===1?"القسم "+ORD[i]:depth===2?AR(i+1):LET[i]||AR(i+1)}
+function crumbs(path){
+  let out=`<a href="#">الأقسام</a>`;
+  for(let d=1;d<path.length;d++){const n=nodeAt(path.slice(0,d));
+    out+=`<span class="sep">›</span><a href="${href(path.slice(0,d))}">${esc(d===1?"القسم "+ORD[path[0]]:short(n.title))}</a>`}
+  return `<div class="crumbs">${out}</div>`;
 }
-function crumbOf(id){const l=S.loc[id];return l?(SHORT[l.ci]||S.chs[l.ci].title)+" › "+l.st:""}
+const CNT={post:["منشور واحد","منشوران","منشورات","منشورًا"],type:["نوع واحد","نوعان","أنواع","نوعًا"],sec:["قسم واحد","قسمان","أقسام","قسمًا"]};
+function cnt(n,k){const w=CNT[k];return n===1?w[0]:n===2?w[1]:AR(n)+" "+(n%100>=3&&n%100<=10?w[2]:w[3])}
+const short=t=>t.length>34?t.slice(0,32)+"…":t;
+function hl(t){let o=esc(t);if(!Q)return o;Q.split(/\s+/).filter(w=>w.length>1).forEach(w=>{o=o.split(esc(w)).join("<mark>"+esc(w)+"</mark>")});return o}
+function postRow(it,crumb){
+  const {p,label,ser}=it,sm=crumb?`<small>${esc(crumb)}</small>`:"";
+  if(ser)return `<details class="ser"><summary class="post"><span class="pt">${hl(label)}${sm}</span><span class="k">${AR(ser.parts.length)} أجزاء ▾</span></summary><div class="parts">`+
+    ser.parts.map(i=>byId[i]).filter(Boolean).map(x=>`<a href="${tg(x.id)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join("")+`</div></details>`;
+  return `<a class="post" href="${tg(p.id)}" target="_blank" rel="noopener"><span class="pt">${hl(label)}${sm}</span><span class="k">${KIND[p.kind]||""}</span></a>`;
+}
 function home(){
-  const latest=[...S.d.posts].sort((a,b)=>b.id-a.id),seen=new Set(),rows=[];
-  for(const p of latest){const key=p.s||p.id;if(seen.has(key))continue;seen.add(key);
-    rows.push({p,label:p.s&&S.d.series[p.s]?S.d.series[p.s].title:p.title,ser:null});if(rows.length===6)break}
-  return `<div class="grid">`+S.chs.map((c,i)=>{const n=c.sections.reduce((a,s)=>a+s.items.length,0);
-      return `<a class="card" href="#c=${i}"><span class="ic">${ICONS[i]||"📁"}</span><b>${esc(SHORT[i]||c.title)}</b><small>${c.sections.length} أقسام · ${n} مادة</small></a>`}).join("")+`</div>`+
-    `<h2 class="sec">أحدث ما نُشر في القناة</h2><div class="list">`+rows.map(it=>rowHtml(it,crumbOf(it.p.id))).join("")+`</div>`+
-    `<footer>${S.d.posts.length} منشورًا مفهرسًا · يُحدَّث تلقائيًا من <a href="https://t.me/${S.d.channel}" target="_blank" rel="noopener">القناة</a></footer>`;
+  return `<div class="list">`+ROOT.kids.map((s,i)=>{
+      const info=s.kids.length?`يشتمل على ${cnt(s.kids.length,"type")} · ${cnt(s.count,"post")}`:cnt(s.count,"post");
+      return `<a class="node big" href="${href([i])}"><span class="num">${AR(i+1)}</span><span class="nt"><span class="lvl">القسم ${ORD[i]}</span><br>${esc(s.title)}<small>${info}</small></span><span class="chev">‹</span></a>`}).join("")+`</div>`+
+    `<footer>${cnt(D.posts.length,"post")} مصنّفة · يُحدَّث تلقائيًا من <a href="https://t.me/${D.channel}" target="_blank" rel="noopener">القناة</a></footer>`;
 }
-function chapter(ci){
-  const c=S.chs[ci];if(!c)return home();
-  let last="",body="";
-  c.sections.forEach((s,j)=>{const g=s.group.join(" › ");if(g&&g!==last)body+=`<div class="grp">${esc(g)}</div>`;last=g;
-    body+=`<h3 class="st" id="s${j}">${esc(s.t)}</h3><div class="list">`+s.items.map(it=>rowHtml(it)).join("")+`</div>`});
-  return `<a class="back" href="#">→ القائمة الرئيسية</a><div class="chead"><span class="ic">${ICONS[ci]||"📁"}</span><h1>${esc(c.title)}</h1></div>`+
-    (c.sections.length>1?`<nav class="chips"><a class="hm" href="#">⌂ الرئيسية</a>`+c.sections.map((s,j)=>`<a href="#c=${ci}&s=${j}" data-s="${j}">${esc(s.t)}</a>`).join("")+`</nav>`:"")+body;
-}
-const OK=new Set(["A","B","STRONG","I","EM","U","S","DEL","CODE","PRE","BLOCKQUOTE","BR"]);
-function clean(html){
-  const doc=new DOMParser().parseFromString("<div>"+html+"</div>","text/html"),root=doc.body.firstChild;
-  root.querySelectorAll("i.emoji").forEach(e=>e.replaceWith(e.textContent));
-  const walk=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType!==1)return;
-    if(!OK.has(c.tagName)){const f=doc.createDocumentFragment();while(c.firstChild)f.appendChild(c.firstChild);c.replaceWith(f);walk(n);return}
-    [...c.attributes].forEach(a=>{if(!(c.tagName==="A"&&a.name==="href"))c.removeAttribute(a.name)});
-    if(c.tagName==="A"){const h=c.getAttribute("href")||"",m=h.match(/t\.me\/(?:s\/)?al_bahth_al_ilmi\/(\d+)/i);
-      if(m&&byId[+m[1]])c.setAttribute("href","#p="+m[1]);
-      else if(/^(https?:|tg:)/i.test(h)){c.setAttribute("target","_blank");c.setAttribute("rel","noopener");
-        const tx=c.textContent.trim();if(/^(https?:\/\/|www\.)/i.test(tx)){try{c.textContent=new URL(/^www\./i.test(tx)?"http://"+tx:tx).hostname.replace(/^www\./,"")+" ↗"}catch(e){}}}
-      else c.removeAttribute("href")}
-    walk(c)})};
-  walk(root);return root.innerHTML;
-}
-function post(id){
-  const d=S.d,p=byId[id];if(!p)return home();
-  const ser=p.s&&d.series[p.s],l=S.loc[id]||(ser&&S.loc[ser.parts[0]]);
-  const crumb=l?`<a href="#c=${l.ci}">${esc(SHORT[l.ci])}</a> › ${esc(l.st)}`:"";
-  const date=p.date?new Date(p.date).toLocaleDateString("ar-SA-u-ca-gregory",{year:"numeric",month:"long",day:"numeric"}):"";
-  let h=`<a class="back" href="#" onclick="if(history.length>1&&S.inSite){history.back();return false}">→ رجوع</a><article class="post">`+
-    (crumb?`<span class="crumb">${crumb}</span>`:"")+`<h1>${esc(p.title)}</h1><div class="meta">`+(date?`<span>${date}</span>`:"")+(p.fwd?`<span>منقول من: ${esc(p.fwd)}</span>`:"")+`</div>`;
-  (p.photos||[]).forEach(src=>h+=`<img src="${esc(src)}" alt="" loading="lazy">`);
-  if(p.html)h+=`<div class="txt">${clean(p.html)}</div>`;
-  if(p.preview&&p.preview.url)h+=`<a class="prev" href="${esc(p.preview.url)}" target="_blank" rel="noopener"><small>${esc(p.preview.site||"")}</small><b>${esc(p.preview.title||p.preview.url)}</b>${p.preview.desc?`<small>${esc(p.preview.desc)}</small>`:""}</a>`;
-  if(p.file)h+=`<div class="box"><span class="bi">📄</span><span class="bt">${esc(p.file.name)}<small>${esc(p.file.size||"")}</small></span><a class="btn" href="${tg(p.id)}" target="_blank" rel="noopener">تنزيل</a></div>`;
-  if(!p.file&&(p.kind==="P"||p.kind==="F"))h+=`<div class="box"><span class="bi">📄</span><span class="bt">${esc(p.title)}<small>${p.kind==="P"?"ملف PDF":"ملف"}</small></span><a class="btn" href="${tg(p.id)}" target="_blank" rel="noopener">تنزيل</a></div>`;
-  if(!p.video&&p.kind==="V")h+=`<div class="box"><span class="bi">▶️</span><span class="bt">مقطع مرئي</span><a class="btn" href="${tg(p.id)}" target="_blank" rel="noopener">مشاهدة</a></div>`;
-  if(p.video)h+=`<div class="box"><span class="bi">▶️</span><span class="bt">مقطع مرئي<small>${esc(p.duration||"")}</small></span><a class="btn" href="${tg(p.id)}" target="_blank" rel="noopener">مشاهدة</a></div>`;
-  if(p.also)h+=`<p class="crumb" style="margin-top:12px">نُشر أيضًا: ${p.also.map(i=>`<a href="${tg(i)}" target="_blank" rel="noopener">#${i}</a>`).join("، ")}</p>`;
-  if(ser){const parts=ser.parts.map(i=>byId[i]).filter(Boolean);
-    h+=`<div class="box" style="display:block"><b style="font-size:16px">${esc(ser.title)} — ${parts.length} أجزاء</b>`+parts.map(x=>`<a href="#p=${x.id}" style="display:block;padding:2px 0;font-size:16px${x.id===id?";color:var(--gold);font-weight:700":""}">${esc(x.title)}</a>`).join("")+`</div>`}
-  h+=`<a class="tglink" href="${tg(p.id)}" target="_blank" rel="noopener">المنشور في قناة تيليجرام</a></article>`;
-  return h;
+function page(path){
+  const n=nodeAt(path);if(!n)return home();
+  const depth=path.length,head=(depth===1?`<div class="lvl">القسم ${ORD[path[0]]}</div>`:"")+`<h2 class="ttl">${esc(n.title)}</h2>`;
+  let sub="",body="";
+  if(n.kids.length){
+    sub=`يشتمل على ${cnt(n.kids.length,depth===1?"type":"sec")}`;
+    body=`<div class="list">`+n.kids.map((k,i)=>{
+      const info=k.kids.length?`${cnt(k.kids.length,"sec")} · ${cnt(k.count,"post")}`:(k.count?cnt(k.count,"post"):"لم تُضف منشوراته بعد");
+      if(!k.count)return `<div class="node" style="opacity:.55"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(k.title)}<small>${info}</small></span></div>`;
+      return `<a class="node" href="${href([...path,i])}"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(k.title)}<small>${info}</small></span><span class="chev">‹</span></a>`}).join("")+`</div>`;
+    if(n.items.length)body+=`<div class="list" style="margin-top:12px">`+n.items.map(it=>postRow(it)).join("")+`</div>`;
+  }else{
+    sub=`${cnt(n.items.length,"post")} — اضغط العنوان لفتح المنشور في القناة`;
+    body=`<div class="list">`+n.items.map(it=>postRow(it)).join("")+`</div>`;
+  }
+  return crumbs(path)+head+`<p class="sub">${sub}</p>`+body;
 }
 function search(){
-  const words=norm(S.q).split(/\s+/).filter(Boolean),seen=new Set(),res=[];
-  S.chs.forEach(c=>c.sections.forEach(s=>s.items.forEach(it=>{
-    const txt=norm(it.label+" "+it.p.title+" "+(it.ser?it.ser.parts.map(i=>byId[i]?byId[i].title:"").join(" "):""));
-    if(!seen.has(it.p.id)&&words.every(w=>txt.includes(w))){seen.add(it.p.id);res.push(it)}})));
-  return `<h2 class="sec" style="margin-top:4px">${res.length?res.length+" نتيجة":"لا نتائج"}</h2>`+
-    (res.length?`<div class="list">`+res.map(it=>rowHtml(it,crumbOf(it.p.id))).join("")+`</div>`:`<div class="empty">جرّب كلمة أخرى، مثل: كشاف، مخطوط، الشاملة، مجلة</div>`);
+  const words=norm(Q).split(/\s+/).filter(Boolean),res=[],seen=new Set();
+  const walk=(n,trail)=>{n.items.forEach(it=>{
+      const txt=it._n||(it._n=norm(it.label+" "+it.p.title+" "+(it.p.html||"").replace(/<[^>]+>/g," ")+" "+(it.p.file?it.p.file.name:"")+" "+(it.ser?it.ser.parts.map(i=>byId[i]?byId[i].title:"").join(" "):"")));
+      if(!seen.has(it.p.id)&&words.every(w=>txt.includes(w))){seen.add(it.p.id);res.push([it,trail.join(" › ")])}});
+    n.kids.forEach(k=>walk(k,[...trail,short(k.title)]))};
+  ROOT.kids.forEach((s,i)=>walk(s,["القسم "+ORD[i]]));
+  return `<h2 class="ttl" style="font-size:19px">${res.length?(res.length===1?"نتيجة واحدة":res.length===2?"نتيجتان":AR(res.length)+(res.length%100>=3&&res.length%100<=10?" نتائج":" نتيجة")):"لا نتائج"}</h2>`+
+    (res.length?`<div class="list">`+res.map(([it,c])=>postRow(it,c)).join("")+`</div>`:`<div class="empty">جرّب كلمة أخرى، مثل: كشاف، مخطوط، الشاملة، مجلة</div>`);
 }
-function render(scrollTop=true){
-  const app=document.getElementById("app"),m=location.hash.match(/c=(\d+)(?:&s=(\d+))?/),pm=location.hash.match(/p=(\d+)/);
-  document.body.classList.toggle("inner",!!(S.q||m||pm));
-  if(S.q){app.innerHTML=search();return}
-  if(pm){app.innerHTML=post(+pm[1]);window.scrollTo(0,0);return}
-  app.innerHTML=m?chapter(+m[1]):home();
-  if(m&&m[2]!=null){const el=document.getElementById("s"+m[2]);if(el){el.scrollIntoView();
-      document.querySelectorAll(".chips a").forEach(a=>a.classList.toggle("on",a.dataset.s===m[2]));return}}
-  if(scrollTop)window.scrollTo(0,0);
+function render(){
+  const app=document.getElementById("app");
+  if(Q){app.innerHTML=search();return}
+  const m=location.hash.match(/^#\/([\d/]+)/),path=m?m[1].split("/").filter(Boolean).map(Number):[];
+  app.innerHTML=path.length?page(path):home();window.scrollTo(0,0);
 }
-document.getElementById("homeBtn").onclick=e=>{e.preventDefault();S.q="";document.getElementById("q").value="";history.pushState(null,"",location.pathname);render()};
-document.getElementById("home").onclick=()=>{S.q="";document.getElementById("q").value="";location.hash="";render()};
-let t;document.getElementById("q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{S.q=e.target.value.trim();render(false)},150)});
-window.addEventListener("hashchange",()=>{S.inSite=true;if(S.q){S.q="";document.getElementById("q").value=""}render()});
+let t;document.getElementById("q").addEventListener("input",e=>{clearTimeout(t);t=setTimeout(()=>{Q=e.target.value.trim();render()},150)});
+window.addEventListener("hashchange",()=>{if(Q){Q="";document.getElementById("q").value=""}render()});
 fetch("data/posts.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
-  d.series=d.series||{};S.d=d;d.posts.forEach(p=>byId[p.id]=p);build();render();
+  D=d;D.series=D.series||{};D.posts.forEach(p=>byId[p.id]=p);build();render();
 }).catch(()=>{document.getElementById("app").innerHTML='<div class="empty">تعذّر تحميل الفهرس.</div>'});
 </script>
 </body>
