@@ -2,7 +2,8 @@ name: مزامنة منشورات القناة
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # كل 15 دقيقة
+    - cron: "*/15 * * * *"   # كل 15 دقيقة: يضيف الجديد
+    - cron: "37 0,12 * * *"  # مرتين يوميًا (3:37 فجرًا و3:37 عصرًا بتوقيت الرياض): فحص المحذوف
   push:                       # يعمل أيضًا عند تعديل كود المزامنة
     branches: [main]
     paths: ["scripts/sync.mjs", ".github/workflows/sync.yml"]
@@ -25,7 +26,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/sync.mjs
+      - run: node scripts/sync.mjs ${{ github.event.schedule == '37 0,12 * * *' && '--scan' || '' }}
       - name: حفظ التحديث
         run: |
           if [ -n "$(git status --porcelain data media)" ]; then

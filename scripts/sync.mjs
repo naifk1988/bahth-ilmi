@@ -2,7 +2,7 @@
 // ويضيف المنشورات الجديدة إلى الفهرس. يعمل في GitHub Actions، ولا يحتاج أي مفتاح.
 //   node scripts/sync.mjs          ← يكمل ما نقص ويضيف الجديد
 //   node scripts/sync.mjs --full   ← يعيد جلب كل المنشورات
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync, unlinkSync } from "node:fs";
 
 const ROOT = new URL("../", import.meta.url);
 const FILE = new URL("data/posts.json", ROOT);
@@ -13,6 +13,7 @@ const byId = new Map(db.posts.map(p => [p.id, p]));
 db.skipped ??= [];
 const skipped = new Set(db.skipped);
 const FULL = process.argv.includes("--full");
+const SCAN = process.argv.includes("--scan");   // فحص الحذف: مرتين يوميًا
 
 const decode = s => s
   .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
@@ -139,20 +140,53 @@ async function apply(items) {
   }
 }
 
-const needBackfill = FULL || !db.backfilled;
-if (needBackfill) {
-  // من الأحدث إلى الأقدم صفحةً صفحة
-  let before = null;
+// يمرّ على صفحة القناة كلها من الأحدث إلى الأقدم ويعيد أرقام المنشورات الظاهرة
+async function walkAll() {
+  const seen = new Set();
+  let before = null, complete = false;
   for (let page = 0; page < 200; page++) {
-    const html = await (await get(`https://t.me/s/${CH}${before ? "?before=" + before : ""}`)).text();
-    const items = parse(html);
-    if (!items.length) break;
+    const items = parse(await (await get(`https://t.me/s/${CH}${before ? "?before=" + before : ""}`)).text());
+    if (!items.length) { complete = before !== null; break; }
+    items.forEach(x => seen.add(x.id));
     await apply(items);
     const min = Math.min(...items.map(x => x.id));
-    if (min <= 1 || (before && min >= before)) break;
+    if (min <= 1 || (before && min >= before)) { complete = true; break; }
     before = min;
   }
+  return { seen, complete };
+}
+
+let removed = 0;
+if (FULL || SCAN || !db.backfilled) {
+  const { seen, complete } = await walkAll();
   db.backfilled = true; updated++;
+  if (SCAN) {
+    // لا يُحكم بالحذف إلا على منشور ظهر منفردًا من قبل (fetched)؛ أجزاء الألبومات لا تظهر منفردة فتُستثنى
+    const tracked = db.posts.filter(p => p.fetched);
+    const found = tracked.filter(p => seen.has(p.id)).length;
+    if (!complete || found < tracked.length * 0.7) {
+      console.log(`scan aborted: complete=${complete}, found ${found}/${tracked.length}`);
+    } else {
+      db.deleted ??= [];
+      const gone = new Set();
+      for (const p of tracked) {
+        if (seen.has(p.id)) { delete p.miss; continue; }
+        p.miss = (p.miss || 0) + 1;
+        if (p.miss >= 2) gone.add(p.id);
+      }
+      if (gone.size) {
+        for (const p of db.posts.filter(p => gone.has(p.id))) {
+          db.deleted.push({ id: p.id, title: p.title, date: new Date().toISOString().slice(0, 10) });
+          for (const f of p.photos || []) { try { unlinkSync(new URL(f, ROOT)); } catch {} }
+        }
+        db.posts = db.posts.filter(p => !gone.has(p.id));
+        for (const id of gone) { if (!skipped.has(id)) { skipped.add(id); db.skipped.push(id); } }
+        removed = gone.size;
+      }
+      db.scanned = new Date().toISOString();
+      console.log(`scan: ${found}/${tracked.length} present, pending ${tracked.filter(p => p.miss === 1).length}, removed ${removed}`);
+    }
+  }
 } else {
   let after = Math.max(...db.posts.map(p => p.id), ...db.skipped, 0);
   for (let page = 0; page < 30; page++) {
@@ -163,9 +197,9 @@ if (needBackfill) {
   }
 }
 
-if (added || updated) {
+if (added || updated || removed || SCAN) {
   db.posts.sort((a, b) => a.id - b.id);
   db.updated = new Date().toISOString();
   writeFileSync(FILE, JSON.stringify(db, null, 1) + "\n");
 }
-console.log(`added ${added}, updated ${updated}, total ${db.posts.length}, missing text: ${db.posts.filter(p => !p.fetched).length}`);
+console.log(`added ${added}, updated ${updated}, removed ${removed}, total ${db.posts.length}, missing text: ${db.posts.filter(p => !p.fetched).length}`);
