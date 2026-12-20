@@ -5409,6 +5409,21 @@
    },
    "date": "2026-12-07",
    "fetched": true
+  },
+  {
+   "id": 490,
+   "title": "المكتبة المخطوطة",
+   "cat": "m",
+   "kind": "V",
+   "auto": true,
+   "html": "المكتبة المخطوطة<br/>منصة لتصفّح كتب التراث الإسلامي مقرونةً بأوثق نسخها الخطية.<br/>حدّد الموضع الذي تريده عبر الفهرس أو البحث النصّي، لتُعرض لك صفحته المقابلة في المخطوط مباشرةً.<br/>أداة عملية للباحثين وطلبة العلم في مراجعة النصوص، والتثبّت من الضبط، وإعادة التحقيق.<br/><a href=\"https://makhtouta.vercel.app/\" target=\"_blank\" rel=\"noopener\">https://makhtouta.vercel.app/</a>",
+   "video": true,
+   "duration": "7:34",
+   "date": "2026-12-20",
+   "photos": [
+    "media/490.jpg"
+   ],
+   "fetched": true
   }
  ],
  "repo": "naifk1988/bahth-ilmi",
@@ -7428,7 +7443,7 @@
    ]
   }
  ],
- "updated": "2026-12-20T05:36:55.756Z",
+ "updated": "2026-12-20T13:22:24.788Z",
  "backfilled": true,
  "deleted": [],
  "scanned": "2026-12-20T05:36:55.755Z"
