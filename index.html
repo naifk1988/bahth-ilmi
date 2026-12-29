@@ -105,11 +105,12 @@ function build(){
   });
   // كل ما لم يُصنَّف (ومنه الجديد) يدخل في «منوّع»
   const misc=ROOT.kids[ROOT.kids.length-1];
-  const target=misc.kids.length===1?misc.kids[0]:misc;
+  const target={title:"منشورات أخرى لم ترد في الفهرس",kids:[],items:[]};
   const rest=[...D.posts].sort((a,b)=>b.id-a.id).filter(p=>!used.has(p.id));
   const fresh=rest.filter(p=>p.auto),old=rest.filter(p=>!p.auto);
   const add=p=>{if(used.has(p.id))return;mark(p);target.items.push(item(p))};
   fresh.forEach(add);old.forEach(add);
+  if(target.items.length){if(!misc.kids.length){misc.kids.push({title:"منوع",kids:[],items:misc.items});misc.items=[]}misc.kids.push(target)}
   // إن كان للقسم نوع واحد بالاسم نفسه فاعرض منشوراته مباشرة
   ROOT.kids.forEach(s=>{if(s.kids.length===1&&!s.kids[0].kids.length&&!s.items.length){s.items=s.kids[0].items;s.kids=[]}});
   const count=n=>n.items.length+n.kids.reduce((a,k)=>a+count(k),0);
@@ -138,7 +139,7 @@ function postRow(it,crumb){
 }
 function home(){
   return `<div class="list">`+ROOT.kids.map((s,i)=>{
-      const info=s.kids.length?`يشتمل على ${cnt(s.kids.length,"type")} · ${cnt(s.count,"post")}`:cnt(s.count,"post");
+      const info=s.kids.length?`يشتمل على ${cnt(s.kids.length,"type").replace(/ان$/,"ين")} · ${cnt(s.count,"post")}`:cnt(s.count,"post");
       return `<a class="node big" href="${href([i])}"><span class="num">${AR(i+1)}</span><span class="nt"><span class="lvl">القسم ${ORD[i]}</span><br>${esc(s.title)}<small>${info}</small></span><span class="chev">‹</span></a>`}).join("")+`</div>`+
     `<a class="contactbox" href="mailto:albhthallmy174@gmail.com"><span class="num" style="background:var(--navy)">✉</span><span class="nt">تواصل معنا<small>albhthallmy174@gmail.com</small></span><span class="chev">‹</span></a>`+
     `<footer>${cnt(D.posts.length,"post")} مصنّفة · يُحدَّث تلقائيًا من <a href="https://t.me/${D.channel}" target="_blank" rel="noopener">القناة</a></footer>`;
@@ -148,7 +149,7 @@ function page(path){
   const depth=path.length,head=(depth===1?`<div class="lvl">القسم ${ORD[path[0]]}</div>`:"")+`<h2 class="ttl">${esc(n.title)}</h2>`;
   let sub="",body="";
   if(n.kids.length){
-    sub=`يشتمل على ${cnt(n.kids.length,depth===1?"type":"sec")}`;
+    sub=`يشتمل على ${cnt(n.kids.length,depth===1?"type":"sec").replace(/ان$/,"ين")}`;
     body=`<div class="list">`+n.kids.map((k,i)=>{
       const info=k.kids.length?`${cnt(k.kids.length,"sec")} · ${cnt(k.count,"post")}`:(k.count?cnt(k.count,"post"):"لم تُضف منشوراته بعد");
       if(!k.count)return `<div class="node" style="opacity:.55"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(k.title)}<small>${info}</small></span></div>`;
