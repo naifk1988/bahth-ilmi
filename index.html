@@ -105,12 +105,11 @@ function build(){
   });
   // كل ما لم يُصنَّف (ومنه الجديد) يدخل في «منوّع»
   const misc=ROOT.kids[ROOT.kids.length-1];
-  const target={title:"منشورات أخرى لم ترد في الفهرس",kids:[],items:[]};
+  const target=misc.kids.length===1?misc.kids[0]:misc;  // المنشورات الجديدة فقط تظهر في «منوّع» حتى تُصنَّف
   const rest=[...D.posts].sort((a,b)=>b.id-a.id).filter(p=>!used.has(p.id));
   const fresh=rest.filter(p=>p.auto),old=rest.filter(p=>!p.auto);
   const add=p=>{if(used.has(p.id))return;mark(p);target.items.push(item(p))};
-  fresh.forEach(add);old.forEach(add);
-  if(target.items.length){if(!misc.kids.length){misc.kids.push({title:"منوع",kids:[],items:misc.items});misc.items=[]}misc.kids.push(target)}
+  fresh.forEach(add);
   // إن كان للقسم نوع واحد بالاسم نفسه فاعرض منشوراته مباشرة
   ROOT.kids.forEach(s=>{if(s.kids.length===1&&!s.kids[0].kids.length&&!s.items.length){s.items=s.kids[0].items;s.kids=[]}});
   const count=n=>n.items.length+n.kids.reduce((a,k)=>a+count(k),0);
