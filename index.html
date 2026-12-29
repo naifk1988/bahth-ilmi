@@ -135,7 +135,7 @@ function postRow(it,crumb){
   const {p,label,ser}=it,sm=crumb?`<small>${esc(crumb)}</small>`:"";
   if(ser)return `<details class="ser"><summary class="post"><span class="pt">${hl(label)}${sm}</span><span class="k">${AR(ser.parts.length)} أجزاء ▾</span></summary><div class="parts">`+
     ser.parts.map(i=>byId[i]).filter(Boolean).map(x=>`<a href="${tg(x.id)}" target="_blank" rel="noopener">${esc(AR(x.title))}</a>`).join("")+`</div></details>`;
-  return `<a class="post" href="${tg(p.id)}" target="_blank" rel="noopener"><span class="pt">${hl(label)}${sm}</span><span class="k">${KIND[p.kind]||""}</span></a>`;
+  return `<a class="post" href="${tg(p.id)}" target="_blank" rel="noopener"><span class="pt">${hl(label)}${sm}</span>${KIND[p.kind]?`<span class="k">${KIND[p.kind]}</span>`:""}</a>`;
 }
 function home(){
   return `<div class="list">`+ROOT.kids.map((s,i)=>{
