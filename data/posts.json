@@ -25,7 +25,7 @@
  "posts": [
   {
    "id": 8,
-   "title": "موقع لتحويل ملف pdf إلى word",
+   "title": "موقع لتحويل ملف بي دي إف إلى وورد",
    "cat": "t",
    "kind": "L",
    "html": "<a href=\"https://pdf.online/\" target=\"_blank\" rel=\"noopener\">https://pdf.online/</a>",
@@ -138,7 +138,7 @@
   },
   {
    "id": 18,
-   "title": "كشاف البحوث الفقهية xl",
+   "title": "كشاف البحوث الفقهية إكسل",
    "cat": "r",
    "kind": "F",
    "tags": [
@@ -287,7 +287,7 @@
   },
   {
    "id": 29,
-   "title": "التعريف بمكتبة IET الرقمية ومجلاتها",
+   "title": "التعريف بمكتبة آي إي تي الرقمية ومجلاتها",
    "cat": "l",
    "kind": "L",
    "html": "نبذة تعريفية عن قاعدة المعلومات IET :<br/>مرحبا بك في مكتبة IET الرقمية<br/>تحتوي مكتبة IET الرقمية على أكثر من 190.000 ورقة فنية من عام 1994 فصاعدًا لجميع المجلات والكتب ومنشورات المؤتمرات وملخصات الندوات الخاصة بـ IET. تتوفر المجلات التي يتم الاستشهاد بها بدرجة عالية مثل Electronics Letters جنبًا إلى جنب مع 44 عنوانًا لمجلة بحثية ، و The Journal of Engineering ، ومجلة IET الذهبية ذات الوصول المفتوح ، و Micro &amp; Nano Letters ، ومجلة IET عبر الإنترنت فقط ، ومجلة الهندسة والتكنولوجيا العضو في IET ، بالإضافة إلى ملخصات الندوة و منشورات المؤتمر. اكتشف المزيد عن المكتبة الرقمية.",
@@ -296,7 +296,7 @@
   },
   {
    "id": 30,
-   "title": "مكتبة IET الرقمية",
+   "title": "مكتبة آي إي تي الرقمية",
    "cat": "l",
    "kind": "L",
    "html": "لزيارة مكتبة IET الرقمية:  <a href=\"https://digital-library.theiet.org/about;jsessionid=d4jmhdxg3xw8.x-iet-live-01\" target=\"_blank\" rel=\"noopener\">https://digital-library.theiet.org/about;jsessionid=d4jmhdxg3xw8.x-iet-live-01</a>",
@@ -416,7 +416,7 @@
   },
   {
    "id": 42,
-   "title": "تحويل PDF إلى وورد ونحوه",
+   "title": "تحويل بي دي إف إلى وورد ونحوه",
    "cat": "x",
    "kind": "X"
   },
@@ -481,7 +481,7 @@
   },
   {
    "id": 47,
-   "title": "موقع rej.org.sa لتحميل ملفات بحثية",
+   "title": "موقع الجامعة لتحميل ملفات بحثية",
    "cat": "l",
    "kind": "L",
    "html": "<a href=\"http://rej.org.sa/dim/downloads.php?action=listdownloads&amp;id=10\" target=\"_blank\" rel=\"noopener\">http://rej.org.sa/dim/downloads.php?action=listdownloads&amp;id=10</a>",
@@ -617,7 +617,7 @@
   },
   {
    "id": 59,
-   "title": "طريقة النسخ من ملف pdf دون فساد التنسيق",
+   "title": "طريقة النسخ من ملف بي دي إف دون فساد التنسيق",
    "cat": "x",
    "kind": "V",
    "video": true,
@@ -642,7 +642,7 @@
   },
   {
    "id": 61,
-   "title": "موقع للتحقق من صحة الحديث (sunnah.one)",
+   "title": "موقع للتحقق من صحة الحديث (الباحث الحديثي)",
    "cat": "h",
    "kind": "L",
    "also": [
@@ -698,7 +698,7 @@
   },
   {
    "id": 66,
-   "title": "مجلد ملفات مفيدة للدراسات العليا (Google Drive)",
+   "title": "مجلد ملفات مفيدة للدراسات العليا على قوقل درايف",
    "cat": "l",
    "kind": "L",
    "html": "ملفات مفيدة حول الدراسات العليا<br/><br/><a href=\"https://drive.google.com/drive/folders/1embTlKfhG8kB6npclHlnXVgsN3lYV1qP\" target=\"_blank\" rel=\"noopener\">https://drive.google.com/drive/folders/1embTlKfhG8kB6npclHlnXVgsN3lYV1qP</a>",
@@ -707,7 +707,7 @@
   },
   {
    "id": 67,
-   "title": "قائمة الدوريات المفهرسة في قاعدة IslamicInfo",
+   "title": "قائمة الدوريات المفهرسة في قاعدة إسلاميك إنفو",
    "cat": "j",
    "kind": "P",
    "file": {
@@ -743,7 +743,7 @@
   },
   {
    "id": 70,
-   "title": "تنبيه: ملف إكسل للمجلات العربية المصنفة في Scopus",
+   "title": "تنبيه: ملف إكسل للمجلات العربية المصنفة في سكوبس",
    "cat": "j",
    "kind": "T",
    "html": "تجدون في هذا الملف اكسل <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i>( باللون الاصفر) المجلات المصنفة في scopus حيث النشر فيها باللغة العربية في التخصصات: العلوم الاجتماعية، دراسات اسلامية؛  الأنظمة و القانون .... الخ....",
@@ -752,7 +752,7 @@
   },
   {
    "id": 71,
-   "title": "المجلات المصنفة في scopus",
+   "title": "المجلات المصنفة في سكوبس",
    "cat": "j",
    "kind": "F",
    "file": {
@@ -803,7 +803,7 @@
   },
   {
    "id": 75,
-   "title": "مكتبة الباحث العلمي على سيرفر Mega",
+   "title": "مكتبة الباحث العلمي على سيرفر ميغا",
    "cat": "l",
    "kind": "L",
    "html": "مكتبة الباحث العلمي على سيرفر Mega  والبحث فيه رائع وسريع <br/><br/><a href=\"https://mega.nz/folder/fZ1EWJAD#kWdrNK9kQvwIR-5S1tUR4Q\" target=\"_blank\" rel=\"noopener\">https://mega.nz/folder/fZ1EWJAD#kWdrNK9kQvwIR-5S1tUR4Q</a>",
@@ -1023,7 +1023,7 @@
   },
   {
    "id": 94,
-   "title": "قناة الباحث العلمي المطور (Ba7ith2)",
+   "title": "قناة الباحث العلمي المطور",
    "cat": "g",
    "kind": "L",
    "html": "رابط القناة <a href=\"https://t.me/Ba7ith2\" target=\"_blank\" rel=\"noopener\">https://t.me/Ba7ith2</a>",
@@ -1277,7 +1277,7 @@
   },
   {
    "id": 124,
-   "title": "فهرس مخطوطات مكتبة الحرم المكي — نسخة الشاملة (bok)",
+   "title": "فهرس مخطوطات مكتبة الحرم المكي — نسخة الشاملة",
    "cat": "m",
    "kind": "F",
    "s": "haram"
@@ -1494,7 +1494,7 @@
   },
   {
    "id": 144,
-   "title": "أداة بحجم 20 ميغا تضاف لبرنامج Word تحوي أكثر من 300 خاصية",
+   "title": "أداة بحجم 20 ميغا تضاف لبرنامج وورد تحوي أكثر من 300 خاصية",
    "cat": "t",
    "kind": "L",
    "html": "هام لمن يقوم بالتحضير لبحث أو رسالة ماجستير أو دكتوراة أو يقوم بالعمل على تنسيق الكتب وتدقيقها: <br/>أداة بحجم 20 ميغا تضاف لبرنامج Word، تحوي أكثر من 300 خاصية؛ أهمها:<br/>- إدراج الآيات القرآنية واستبدال آيات المستند وفهرستها بالرسم الذي تريده: [نافع (قالون وورش)، ابن كثير (البزي وقنبل)، أبو عمرو (الدوري والسوسي)،  عاصم (شعبة وحفص)]، وإجراء عشرات العمليات على الآيات القرآنية وأقواسها وتخريجاتها.<br/>- تحويل الآيات من الرسم الإملائي إلى الرسم العثماني آلياً، وأيضاً من الرسم العثماني إلى الرسم الإملائي.<br/>- دعم كامل لمصحف المدينة النبوية بإصداريه الأول والثاني.<br/>- تنسيق الأبيات الشعرية ضمن المستند آلياً، مع الكثير من خيارات ضبط القصائد والتحكم بها وإجراء العمليات عليها.<br/>- الفهرسة الآلية الاحترافية للآيات القرآنية مع خيارات لفهرسة الآيات المخرجة فقط، وأيضاً فهرسة الأحاديث والأعلام والقصائد وغيرها من النصوص على اختلاف أشكالها، وذلك عن طريق الإشارات المرجعية وعن طريق الحقول.<br/>- عمليات شتى على (ما بين قوسين)، وإنشاء النطاقات المخصصة والتحكم بها وإجراء الكثير من العمليات عليها.<br/>- التحكم بالعبارات المميزة بلون ما، وإجراء العمليات المتنوعة عليها، وترتيبها حسب اللون، وفهرستها حسب اللون أيضاً.<br/>- تحويل عبارات الدعاء والرموز آلياً للشكل الذي تريده، سواء أكان حسب خط AGA Arabesque أم حسب خط ATraditional Arabic أم حسب خط المدرجات KFGQPC Arabic Symbols، بالإضافة لإجراء العديد من العمليات على هذه الرموز.<br/>- بحث مباشر في ملفات الوورد، وأيضاً بحث من خلال الفهرسة كما هو الحال في الباحث الشامل لكن مع خيارات أوسع وأسرع.<br/>- عمليات متعددة على الحواشي السفلية.<br/>- أكثر من 100 خاصية أخرى تتعلق بـ: الاستبدال المتعدد، وإيجاد ملفات Word المتشابهة، وتحويل المستند إلى PDF، وعلامات الترقيم، والترقيم، والصفحات، والفقرات، والأنماط، والخطوط، والفواصل، والأسماء المركبة، والجداول، والتعليقات، والارتباطات التشعبية، ورمز الباركود ورمز Qr Code، وإزالة المسافات، وغير ذلك الكثير.<br/><br/><a href=\"https://www.youtube.com/playlist?list=PLgE9kJofiSYLmeDIrJ8qnzNwbUKAP7QG6\" target=\"_blank\" rel=\"noopener\">https://www.youtube.com/playlist?list=PLgE9kJofiSYLmeDIrJ8qnzNwbUKAP7QG6</a><br/><br/><br/>هذا رابط مباشر للتحميل :<br/><a href=\"https://www.shhada.net/contents/downloadsm/4MAEgubYzqynkm6y.zip\" target=\"_blank\" rel=\"noopener\">https://www.shhada.net/contents/downloadsm/4MAEgubYzqynkm6y.zip</a><br/><br/>أو يمكنك التحميل من جوجل درايف هنا:<br/><a href=\"https://drive.google.com/drive/folders/1xiNKcqfdafquA8wRiPxaB6afOnqEBjAo\" target=\"_blank\" rel=\"noopener\">https://drive.google.com/drive/folders/1xiNKcqfdafquA8wRiPxaB6afOnqEBjAo</a><br/><br/>وهذه قناة الإضافة على تليجرام:<br/><a href=\"https://t.me/albyan_word\" target=\"_blank\" rel=\"noopener\">https://t.me/albyan_word</a><br/><br/>هي تشبه لحد ما برمجيات عقيل وكلاهما ممتاز ولكل منهما خصائصه.",
@@ -1548,7 +1548,7 @@
   },
   {
    "id": 148,
-   "title": "موقع للتصرف في ملفات pdf من تقسيم وضغط ودمج وتحويل إلى وورد وغيره",
+   "title": "موقع للتصرف في ملفات بي دي إف من تقسيم وضغط ودمج وتحويل إلى وورد وغيره",
    "cat": "t",
    "kind": "L",
    "html": "<a href=\"https://www.ilovepdf.com/ar\" target=\"_blank\" rel=\"noopener\">https://www.ilovepdf.com/ar</a>",
@@ -1625,7 +1625,7 @@
   },
   {
    "id": 153,
-   "title": "أفضل 11 موقع لتحميل الكتب و الأبحاث الكاملة بصيغة pdf",
+   "title": "أفضل 11 موقع لتحميل الكتب و الأبحاث الكاملة بصيغة بي دي إف",
    "cat": "l",
    "kind": "L",
    "html": "<a href=\"https://twitter.com/c_4et/status/1556647230324482048?t=pWl5PcbasbvcBY6lWUhkPA&amp;s=09\" target=\"_blank\" rel=\"noopener\">https://twitter.com/c_4et/status/1556647230324482048?t=pWl5PcbasbvcBY6lWUhkPA&amp;s=09</a>",
@@ -2026,7 +2026,7 @@
   },
   {
    "id": 182,
-   "title": "أسهل طريقة لنسخ النصوص من ملف PDF",
+   "title": "أسهل طريقة لنسخ النصوص من ملف بي دي إف",
    "cat": "t",
    "kind": "L",
    "html": "<a href=\"https://twitter.com/Abdulaziz_Hmadi/status/1514255201963806728?s=20&amp;t=E2K5w932RSSBcZKSQvN3wA\" target=\"_blank\" rel=\"noopener\">https://twitter.com/Abdulaziz_Hmadi/status/1514255201963806728?s=20&amp;t=E2K5w932RSSBcZKSQvN3wA</a>",
@@ -2448,7 +2448,7 @@
   },
   {
    "id": 219,
-   "title": "بوت لتوفير المصادر المنشورة في المجلات (albaahthbot)",
+   "title": "بوت لتوفير المصادر المنشورة في المجلات",
    "cat": "g",
    "kind": "L",
    "tags": [
@@ -3215,7 +3215,7 @@
   },
   {
    "id": 282,
-   "title": "موقع للتصرف في ملف الpdf من دمج وضغط وغيره",
+   "title": "موقع للتصرف في ملف البي دي إف من دمج وضغط وغيره",
    "cat": "t",
    "kind": "L",
    "html": "علي الشيخ (arab_coding@) غرَّد: موقع رائع يحل أغلب مشاكلك في التعامل مع ملفات PDF.. مفيد جداً<br/>يساعدك بـ<br/>1- تقليص حجم PDF<br/>2- تحويل PDF إلى باوربوينت والعكس<br/>3- تحويل PDF إلى صورة JPG والعكس<br/>4- تحويل PDF إلى إكسل والعكس<br/>5- تحويل PDF إلى وورد والعكس<br/> وغيرها<br/><br/><a href=\"https://t.co/EF4przBNz5\" target=\"_blank\" rel=\"noopener\">https://t.co/EF4przBNz5</a><br/><br/>فضله ستحتاج إليه مستقبلاً <a href=\"https://t.co/8IPh2sKVoI\" target=\"_blank\" rel=\"noopener\">https://t.co/8IPh2sKVoI</a><br/><a href=\"https://twitter.com/arab_coding/status/1459078963666599960?s=20\" target=\"_blank\" rel=\"noopener\">https://twitter.com/arab_coding/status/1459078963666599960?s=20</a>",
@@ -3242,7 +3242,7 @@
   },
   {
    "id": 284,
-   "title": "مكتبة pdf درايف ٨٥ مليون كتاب",
+   "title": "مكتبة بي دي إف درايف ٨٥ مليون كتاب",
    "cat": "l",
    "kind": "L",
    "html": "عااااجل أعلنت مكتبة PDF Drive عن توفير جميع الكتب الموجودة بالعالم مجانًا وللجميع <br/><br/>عدد الكتب حوالي 85 مليون كتاب جاهزين للتحميل، رابط المكتبة :<br/><a href=\"https://www.pdfdrive.com/\" target=\"_blank\" rel=\"noopener\">https://www.pdfdrive.com/</a>",
@@ -3344,7 +3344,7 @@
   },
   {
    "id": 294,
-   "title": "مشاريع نُقاية: tafsir.app وsunnah.one ومقرئ وغيرها",
+   "title": "مشاريع نُقاية: الباحث القرآني والباحث الحديثي ومقرئ وغيرها",
    "cat": "t",
    "kind": "T",
    "html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i> مشاريع نُقاية<br/><br/>❖&rlm; <a href=\"https://tafsir.app/\" target=\"_blank\" rel=\"noopener\">https://tafsir.app</a> · <b>الباحث القرآني<br/></b>❖&rlm; <a href=\"https://sunnah.one/\" target=\"_blank\" rel=\"noopener\">https://sunnah.one</a> · <b>الباحث الحديثي<br/></b>❖&rlm; <a href=\"http://muqri.com/\" target=\"_blank\" rel=\"noopener\">muqri.com</a> · <b>المقرئ<br/></b>❖&rlm; <a href=\"http://app.turath.io/\" target=\"_blank\" rel=\"noopener\">app.turath.io</a> · <b>تراث</b> · ٨٬٢٣٨ كتابا للقراءة والتحميل<br/>❖&rlm; <a href=\"https://read.tafsir.one/\" target=\"_blank\" rel=\"noopener\">https://read.tafsir.one</a> · <b>التفسير التفاعلي<br/></b>❖&rlm; <a href=\"http://takw.in/\" target=\"_blank\" rel=\"noopener\">takw.in</a> · <b>تكوين الراسخين</b> · منهج شامل للعلوم الشرعية مع شروح ومواد  أخرى<br/>❖&rlm; <a href=\"https://qari.app/\" target=\"_blank\" rel=\"noopener\">https://qari.app</a> · <b>القارئ</b> · للاستماع إلى القرآن بصوت أكثر من ١٠٠ قارئ<br/>❖&rlm; <a href=\"http://t.me/faidahbot\" target=\"_blank\" rel=\"noopener\">t.me/faidahbot</a> · <b>مُجدوِل العلم</b> · اشترك بفوائد يومية، ليستمر ارتقاؤك في العلم<br/>❖&rlm; <a href=\"https://bahith.app/\" target=\"_blank\" rel=\"noopener\">https://bahith.app</a> · <b>الباحث العلمي</b> · بحث فوري في أكبر مكتبة على الشبكة. كتب · دروس · مخطوطات<br/>❖&rlm; <a href=\"https://muhaffidh.app/\" target=\"_blank\" rel=\"noopener\">https://muhaffidh.app</a> · <b>المصحف المحفظ</b> · مصحف يساعد على حفظ القرآن ومراجعته<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299BB.png')\"><b>♻️</b></i> ساهموا في النشر · يستمر لكم الأجر",
@@ -4354,7 +4354,7 @@
   },
   {
    "id": 381,
-   "title": "المنصة الإلكترونية للمجلات (منشور X)",
+   "title": "المنصة الإلكترونية للمجلات (منشور في منصة إكس)",
    "cat": "j",
    "kind": "L",
    "html": "<a href=\"https://x.com/iu_edu/status/1872959211526864929?s=12\" target=\"_blank\" rel=\"noopener\">https://x.com/iu_edu/status/1872959211526864929?s=12</a>",
@@ -4420,7 +4420,7 @@
   },
   {
    "id": 388,
-   "title": "‏استخراج النص من ملفات ال PDF أو الصور",
+   "title": "‏استخراج النص من ملفات البي دي إف أو الصور",
    "cat": "t",
    "kind": "V",
    "html": "استخراج النص من ملفات pdf أو الصور وبكفاءة عالية مع اللغة العربية، مجاناً، والبرنامج موجود في جهازك ومن مايكروسوفت نفسها<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br/><a href=\"https://youtu.be/3WXuVQjslfg\" target=\"_blank\" rel=\"noopener\">https://youtu.be/3WXuVQjslfg</a>",
@@ -4436,7 +4436,7 @@
   },
   {
    "id": 389,
-   "title": "تحويل ملفات ال PDF إلى وورد بدون برامج",
+   "title": "تحويل ملفات البي دي إف إلى وورد بدون برامج",
    "cat": "x",
    "kind": "V",
    "video": true,
@@ -4653,7 +4653,7 @@
   },
   {
    "id": 414,
-   "title": "Magazine — العدد 38",
+   "title": "مجلة — العدد ٣٨",
    "cat": "j",
    "kind": "P",
    "file": {
@@ -4745,7 +4745,7 @@
   },
   {
    "id": 421,
-   "title": "ملف PDF (بلا عنوان وصفي)",
+   "title": "ملف بلا عنوان وصفي",
    "cat": "x",
    "kind": "P",
    "file": {
@@ -4846,7 +4846,7 @@
   },
   {
    "id": 430,
-   "title": "صورة من منشور على X",
+   "title": "صورة من منشور في منصة إكس",
    "cat": "x",
    "kind": "L",
    "html": "<a href=\"https://x.com/master_and_phd/status/1931628855212507230/photo/1\" target=\"_blank\" rel=\"noopener\">https://x.com/master_and_phd/status/1931628855212507230/photo/1</a>",
@@ -5154,7 +5154,7 @@
   },
   {
    "id": 458,
-   "title": "تطبيق بأدوات عديدة لإدارة ملفات pdf",
+   "title": "تطبيق بأدوات عديدة لإدارة ملفات بي دي إف",
    "cat": "t",
    "kind": "L",
    "html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E89.png')\"><b>🎉</b></i> أهلاً بك في قناة عُدّة القارئ للملفات الرقمية<br/>تطبيق شامل ومجاني يحتوي على أكثر من 16 أداة ذكية لإدارة ملفات PDF باحترافية:<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9396.png')\"><b>📖</b></i> عرض وقراءة<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F939D.png')\"><b>📝</b></i> استخراج نصوص وصور<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9496.png')\"><b>🔖</b></i> إدارة إشارات مرجعية<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938A.png')\"><b>📊</b></i> تحليل الفصول<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938B.png')\"><b>📋</b></i> دمج وضغط الملفات<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA1.png')\"><b>🛡</b></i> إضافة علامات مائية<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9493.png')\"><b>🔓</b></i> إزالة الحماية<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9A80.png')\"><b>🚀</b></i> سهل، مجاني، عربي بالكامل&#33;<br/><br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i> التحميل من GitHub<br/><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i> الموقع: <a href=\"https://reader-toolkits.web.app/\" target=\"_blank\" rel=\"noopener\">https://reader-toolkits.web.app</a><br/><br/><a href=\"?q=%23%D8%B9%D8%AF%D8%A9_%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A6\">#عدة_القارئ</a> <a href=\"?q=%23PDF_Tools\">#PDF_Tools</a> <a href=\"?q=%23%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA_%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9\">#تطبيقات_مجانية</a> <a href=\"?q=%23%D9%82%D8%B1%D8%A7%D8%A1%D8%A9_%D8%B1%D9%82%D9%85%D9%8A%D8%A9\">#قراءة_رقمية</a>",
@@ -6260,7 +6260,7 @@
       ],
       [
        18,
-       "كشاف البحوث الفقهية xl"
+       "كشاف البحوث الفقهية إكسل"
       ],
       [
        19,
@@ -6494,7 +6494,7 @@
       ],
       [
        284,
-       "مكتبة pdf درايف ٨٥ مليون كتاب"
+       "مكتبة بي دي إف درايف ٨٥ مليون كتاب"
       ],
       [
        308,
@@ -6518,7 +6518,7 @@
       ],
       [
        153,
-       "أفضل 11 موقع لتحميل الكتب و الأبحاث الكاملة بصيغة pdf"
+       "أفضل 11 موقع لتحميل الكتب و الأبحاث الكاملة بصيغة بي دي إف"
       ],
       [
        142,
@@ -6530,7 +6530,7 @@
       ],
       [
        30,
-       "مكتبة IET الرقمية"
+       "مكتبة آي إي تي الرقمية"
       ],
       [
        163,
@@ -6603,11 +6603,11 @@
       ],
       [
        67,
-       "قائمة الدوريات المفهرسة في قاعدة IslamicInfo"
+       "قائمة الدوريات المفهرسة في قاعدة إسلاميك إنفو"
       ],
       [
        71,
-       "المجلات المصنفة في scopus"
+       "المجلات المصنفة في سكوبس"
       ],
       [
        226,
@@ -6692,7 +6692,7 @@
       ],
       [
        75,
-       "مكتبة الباحث العلمي على سيرفر Mega"
+       "مكتبة الباحث العلمي على سيرفر ميغا"
       ],
       [
        48,
@@ -6844,42 +6844,42 @@
    ]
   },
   {
-   "title": "أدوات مساعدة للتعامل مع ملفات pdf والوورد وأمور تقنية مساعدة للباحث",
+   "title": "أدوات مساعدة للتعامل مع ملفات بي دي إف والوورد وأمور تقنية مساعدة للباحث",
    "sections": [
     {
-     "t": "مواقع للتصرف في ملفات pdf",
+     "t": "مواقع للتصرف في ملفات بي دي إف",
      "items": [
       [
        148,
-       "موقع للتصرف في ملفات pdf من تقسيم وضغط ودمج وتحويل إلى وورد وغيره"
+       "موقع للتصرف في ملفات بي دي إف من تقسيم وضغط ودمج وتحويل إلى وورد وغيره"
       ],
       [
        8,
-       "موقع لتحويل ملف pdf إلى word"
+       "موقع لتحويل ملف بي دي إف إلى وورد"
       ],
       [
        42,
-       "تحويل PDF إلى وورد ونحوه"
+       "تحويل بي دي إف إلى وورد ونحوه"
       ],
       [
        389,
-       "تحويل ملفات ال PDF إلى وورد بدون برامج"
+       "تحويل ملفات البي دي إف إلى وورد بدون برامج"
       ],
       [
        282,
-       "موقع للتصرف في ملف الpdf من دمج وضغط وغيره"
+       "موقع للتصرف في ملف البي دي إف من دمج وضغط وغيره"
       ],
       [
        59,
-       "طريقة النسخ من ملف pdf دون فساد التنسيق"
+       "طريقة النسخ من ملف بي دي إف دون فساد التنسيق"
       ],
       [
        182,
-       "أسهل طريقة لنسخ النصوص من ملف PDF"
+       "أسهل طريقة لنسخ النصوص من ملف بي دي إف"
       ],
       [
        388,
-       "‏استخراج النص من ملفات ال PDF أو الصور"
+       "‏استخراج النص من ملفات البي دي إف أو الصور"
       ],
       [
        137,
@@ -6891,7 +6891,7 @@
       ],
       [
        458,
-       "تطبيق بأدوات عديدة لإدارة ملفات pdf"
+       "تطبيق بأدوات عديدة لإدارة ملفات بي دي إف"
       ]
      ]
     },
@@ -6912,7 +6912,7 @@
       ],
       [
        144,
-       "أداة بحجم 20 ميغا تضاف لبرنامج Word تحوي أكثر من 300 خاصية"
+       "أداة بحجم 20 ميغا تضاف لبرنامج وورد تحوي أكثر من 300 خاصية"
       ],
       [
        183,

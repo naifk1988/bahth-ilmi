@@ -71,12 +71,12 @@ mark{background:#f5dd9e;color:inherit;border-radius:3px}
 const ORD=["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن"];
 const AR=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
 const LET=["أ","ب","ج","د","هـ","و","ز","ح","ط","ي"];
-const KIND={P:"PDF",F:"ملف",L:"موقع",V:"مقطع",T:"فائدة",A:"تطبيق"};
+const KIND={P:"ملف",F:"ملف",L:"موقع",V:"مقطع",T:"فائدة",A:"تطبيق"};
 const TITLES=["فوائد ونصائح متعلقة بجميع مراحل كتابة البحث العلمي وقنوات لخدمة الباحثين",
  "مهارات وطرق التحقيق ومصادر إيجاد المخطوطات ومهارات البحث فيها",
  "الموسوعات والكشافات وقرارات المجامع والهيئات والفتاوى",
  "المكتبات والمجلات والمحركات البحثية وشروحاتها ومهارات التعامل معها",
- "أدوات مساعدة للتعامل مع ملفات PDF والوورد وأمور تقنية مساعدة للباحث",
+ "أدوات مساعدة للتعامل مع ملفات البي دي إف والوورد وأمور تقنية مساعدة للباحث",
  "منوّع"];
 const norm=s=>s.replace(/[ً-ْٰـ]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").toLowerCase();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -129,12 +129,12 @@ function crumbs(path){
 }
 const CNT={post:["منشور واحد","منشوران","منشورات","منشورًا"],type:["نوع واحد","نوعان","أنواع","نوعًا"],sec:["قسم واحد","قسمان","أقسام","قسمًا"]};
 function cnt(n,k){const w=CNT[k];return n===1?w[0]:n===2?w[1]:AR(n)+" "+(n%100>=3&&n%100<=10?w[2]:w[3])}
-const short=t=>t.length>34?t.slice(0,32)+"…":t;
-function hl(t){let o=esc(t);if(!Q)return o;Q.split(/\s+/).filter(w=>w.length>1).forEach(w=>{o=o.split(esc(w)).join("<mark>"+esc(w)+"</mark>")});return o}
+const short=t=>(t=AR(t)).length>34?t.slice(0,32)+"…":t;
+function hl(t){t=AR(t);let o=esc(t);if(!Q)return o;Q.split(/\s+/).filter(w=>w.length>1).forEach(w=>{o=o.split(esc(w)).join("<mark>"+esc(w)+"</mark>")});return o}
 function postRow(it,crumb){
   const {p,label,ser}=it,sm=crumb?`<small>${esc(crumb)}</small>`:"";
   if(ser)return `<details class="ser"><summary class="post"><span class="pt">${hl(label)}${sm}</span><span class="k">${AR(ser.parts.length)} أجزاء ▾</span></summary><div class="parts">`+
-    ser.parts.map(i=>byId[i]).filter(Boolean).map(x=>`<a href="${tg(x.id)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join("")+`</div></details>`;
+    ser.parts.map(i=>byId[i]).filter(Boolean).map(x=>`<a href="${tg(x.id)}" target="_blank" rel="noopener">${esc(AR(x.title))}</a>`).join("")+`</div></details>`;
   return `<a class="post" href="${tg(p.id)}" target="_blank" rel="noopener"><span class="pt">${hl(label)}${sm}</span><span class="k">${KIND[p.kind]||""}</span></a>`;
 }
 function home(){
@@ -146,14 +146,14 @@ function home(){
 }
 function page(path){
   const n=nodeAt(path);if(!n)return home();
-  const depth=path.length,head=(depth===1?`<div class="lvl">القسم ${ORD[path[0]]}</div>`:"")+`<h2 class="ttl">${esc(n.title)}</h2>`;
+  const depth=path.length,head=(depth===1?`<div class="lvl">القسم ${ORD[path[0]]}</div>`:"")+`<h2 class="ttl">${esc(AR(n.title))}</h2>`;
   let sub="",body="";
   if(n.kids.length){
     sub=`يشتمل على ${cnt(n.kids.length,depth===1?"type":"sec").replace(/ان$/,"ين")}`;
     body=`<div class="list">`+n.kids.map((k,i)=>{
       const info=k.kids.length?`${cnt(k.kids.length,"sec")} · ${cnt(k.count,"post")}`:(k.count?cnt(k.count,"post"):"لم تُضف منشوراته بعد");
-      if(!k.count)return `<div class="node" style="opacity:.55"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(k.title)}<small>${info}</small></span></div>`;
-      return `<a class="node" href="${href([...path,i])}"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(k.title)}<small>${info}</small></span><span class="chev">‹</span></a>`}).join("")+`</div>`;
+      if(!k.count)return `<div class="node" style="opacity:.55"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(AR(k.title))}<small>${info}</small></span></div>`;
+      return `<a class="node" href="${href([...path,i])}"><span class="num">${depth===1?AR(i+1):LET[i]}</span><span class="nt">${esc(AR(k.title))}<small>${info}</small></span><span class="chev">‹</span></a>`}).join("")+`</div>`;
     if(n.items.length)body+=`<div class="list" style="margin-top:12px">`+n.items.map(it=>postRow(it)).join("")+`</div>`;
   }else{
     sub=`${cnt(n.items.length,"post")} — اضغط العنوان لفتح المنشور في القناة`;
